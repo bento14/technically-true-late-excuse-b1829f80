@@ -1,6 +1,6 @@
 import os
 
-LINE = "Sorry I'm late: a six-year-old asked why the sky is blue, and 'because' felt like betraying science."
+LINE = "Sorry I'm late: my stopped watch was exactly right twice today, just never when I checked it."
 
 
 def main():
